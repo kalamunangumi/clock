@@ -5,7 +5,7 @@ function App() {
 
   return (
     <>
-    <div><DateComponent/></div> 
+    <div className='dateComponentDiv'><DateComponent/></div> 
     </>
   )
 }
